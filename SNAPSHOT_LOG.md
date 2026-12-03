@@ -23,3 +23,4 @@ be a healthy run. A source that fails three runs in a row is marked broken.
 | 2026-08-02 | unknown | success | run log expired before this file existed | [log](https://github.com/MartinBlomqvistDev/hazium/actions/runs/30735424428) |
 | 2026-09-02 | 3/4 | success | kemi_sales unreachable | [log](https://github.com/MartinBlomqvistDev/hazium/actions/runs/33605744513) |
 | 2026-10-02 | 4/4 | success |  | [log](https://github.com/MartinBlomqvistDev/hazium/actions/runs/36991243194) |
+| 2026-12-03 | 4/4 | success |  | [log](https://github.com/MartinBlomqvistDev/hazium/actions/runs/47019743636) |
